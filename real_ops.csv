@@ -187,3 +187,8 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-11-29T13:08:57+00:00,real,venta,KXATPCHALLENGERMATCH-26NOV29ZHUAUN-AUN,Pablo Aunion,8,0.12,0.07,0.61,,50.5908,quedan=0 estado=llenos=8.00 resto=0.00
 2026-11-29T13:26:11+00:00,real,compra,KXATPCHALLENGERMATCH-26NOV29FRYCOL-FRY,Viktor Frydrych,5,0.46,0.47,2.39,,48.2038,pedidos=5 estado=llenos=5.00 resto=0.00
 2026-11-29T13:37:57+00:00,real,venta,KXATPCHALLENGERMATCH-26NOV29FRYCOL-FRY,Viktor Frydrych,5,0.91,0.9,4.52,,52.7251,quedan=0 estado=llenos=5.00 resto=0.00
+2026-11-29T14:52:13+00:00,real,compra,KXATPCHALLENGERMATCH-26NOV29TALSAV-TAL,Tomas Talajka,13,0.2,0.21,2.75,,49.9795,pedidos=13 estado=llenos=13.00 resto=0.00
+2026-11-29T15:19:14+00:00,real,compra,KXATPCHALLENGERMATCH-26NOV29VASCHE-CHE,Anton Chekhov,6,0.42,0.43,2.62,,47.3571,pedidos=6 estado=llenos=6.00 resto=0.00
+2026-11-29T15:21:22+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26NOV29TALSAV-TAL,Tomas Talajka,13,,,0.0,-2.75,,no
+2026-11-29T16:05:31+00:00,real,venta,KXATPCHALLENGERMATCH-26NOV29VASCHE-CHE,Anton Chekhov,6,0.56,0.55,3.26,,50.6136,quedan=0 estado=llenos=6.00 resto=0.00
+2026-11-29T20:19:44+00:00,real,compra,KXATPCHALLENGERMATCH-26NOV29VILPER-PER,Benjamin Perez Mora,9,0.27,0.28,2.55,,48.0594,pedidos=9 estado=llenos=9.00 resto=0.00
