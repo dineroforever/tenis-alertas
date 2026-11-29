@@ -222,3 +222,5 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-11-27T22:43:00+00:00,17584145,KXWTACHALLENGERMATCH-26NOV27HERRIE-HER,Alicia Herrero Linana,Julia Riera,"Buenos Aires, Argentina",3-4,0.4661,0.494,0.4241,0.36,0.35,10.6,23.9,9.72,edge>10+vol<300k
 2026-11-28T20:56:56+00:00,17584239,KXATPCHALLENGERMATCH-26NOV28ALVAAND-ALVA,Luis Carlos Álvarez Valdés,Lucas Andrade Da Silva,"San Salvador, El Salvador",6-5,0.7447,0.7682,0.7096,0.67,0.66,7.5,8.6,9.38,precio>60+p>65
 2026-11-29T01:22:38+00:00,17584071,KXATPCHALLENGERMATCH-26NOV28SWESCH-SCH,Tristan Schoolkate,Dane Sweeny,"Playford City,  Australia ",4-5,0.4778,0.4853,0.4667,0.31,0.3,16.8,47.0,9.92,edge>10
+2026-11-29T13:10:34+00:00,17654200,KXATPCHALLENGERMATCH-26NOV29FRYCOL-FRY,Viktor Frydrych,Andrea Colombo,"Chisinau Indoors, Moldova",4-6 6-4 2-2,0.521,0.5483,0.48,0.43,0.42,9.1,16.4,9.89,vol<300k
+2026-11-29T13:48:48+00:00,17654197,KXATPCHALLENGERMATCH-26NOV29MACJON-MAC,James Mackinlay,Ben Jones,"Chisinau Indoors, Moldova",6-2 6-7 0-0,0.5473,0.5565,0.5333,0.39,0.38,15.7,34.5,9.75,edge>10
