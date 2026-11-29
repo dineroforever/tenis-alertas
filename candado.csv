@@ -351,3 +351,5 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo,precio_salida,candado_10_
 2026-11-27T14:11:06+00:00,real,KXATPCHALLENGERMATCH-26NOV27ARNPIE-PIE,Benjamin Pietri,0.23,43,liquidacion,0.0,0.22,0.22,0.22,0.22
 2026-11-27T23:41:45+00:00,sombra,KXWTACHALLENGERMATCH-26NOV27HERRIE-HER,Alicia Herrero Linana,0.36,27,liquidacion,0.0,0.35,0.35,0.35,
 2026-11-28T00:52:29+00:00,real,KXATPCHALLENGERMATCH-26NOV27BICMIG-MIG,Luis Guto Miguel,0.52,19,valor_justo,0.98,,,,
+2026-11-28T22:51:51+00:00,sombra,KXATPCHALLENGERMATCH-26NOV28ALVAAND-ALVA,Luis Carlos Álvarez Valdés,0.67,14,valor_justo,0.65,0.66,0.66,0.66,0.66
+2026-11-29T01:31:22+00:00,sombra,KXATPCHALLENGERMATCH-26NOV28SWESCH-SCH,Tristan Schoolkate,0.31,32,valor_justo,0.31,,,,
