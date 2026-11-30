@@ -441,3 +441,6 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo_salida,precio_salida,max_
 2026-11-29T16:51:10+00:00,sombra,KXDAVISCUPMATCH-26NOV29MUSJOD-JOD,Rafael Jódar,0.43,23,valor_justo,0.12,0.42,0.12,1,42,no,no,no
 2026-11-29T17:02:05+00:00,sombra,KXATPCHALLENGERMATCH-26NOV29HOMBAU-HOM,Patrik Homola,0.28,35,liquidacion,0.0,0.27,0.0,1,33,no,no,no
 2026-11-29T18:55:58+00:00,sombra,KXATPCHALLENGERMATCH-26NOV29GANURR-URR,Andres Urrea,0.31,32,liquidacion,0.0,0.38,0.0,11,46,si,si,no
+2026-11-29T20:42:00+00:00,real,KXATPCHALLENGERMATCH-26NOV29VILPER-PER,Benjamin Perez Mora,0.27,37,valor_justo,0.22,0.25,0.04,14,22,no,no,no
+2026-11-29T20:42:02+00:00,sombra,KXATPCHALLENGERMATCH-26NOV29VILPER-PER,Benjamin Perez Mora,0.24,41,valor_justo,0.22,0.45,0.04,6,33,si,si,si
+2026-11-29T20:52:35+00:00,real,KXATPCHALLENGERMATCH-26NOV29LEGALVA-LEG,Timo Legout,0.52,19,valor_justo,0.12,0.52,0.12,2,12,no,no,no
