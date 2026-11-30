@@ -195,3 +195,10 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-11-29T20:40:16+00:00,real,compra,KXATPCHALLENGERMATCH-26NOV29LEGALVA-LEG,Timo Legout,5,0.52,0.53,2.69,,45.372,pedidos=5 estado=llenos=5.00 resto=0.00
 2026-11-29T20:42:02+00:00,real,venta,KXATPCHALLENGERMATCH-26NOV29VILPER-PER,Benjamin Perez Mora,9,0.22,0.21,1.87,,47.2438,quedan=0 estado=llenos=9.00 resto=0.00
 2026-11-29T20:52:36+00:00,real,venta,KXATPCHALLENGERMATCH-26NOV29LEGALVA-LEG,Timo Legout,5,0.12,0.11,0.56,,47.8068,quedan=0 estado=llenos=5.00 resto=0.00
+2026-11-30T14:48:57+00:00,real,compra,KXATPCHALLENGERMATCH-26NOV30GUTOKO-GUT,Niklas Guttau,6,0.41,0.42,2.56,,45.2452,pedidos=6 estado=llenos=6.00 resto=0.00
+2026-11-30T14:53:50+00:00,real,venta,KXATPCHALLENGERMATCH-26NOV30GUTOKO-GUT,Niklas Guttau,0,0.78,0.77,0.0,,45.2452,quedan=6 estado=llenos=0.00 resto=0.00
+2026-11-30T14:54:22+00:00,real,venta,KXATPCHALLENGERMATCH-26NOV30GUTOKO-GUT,Niklas Guttau,6,0.78,0.66,3.93,,49.1723,quedan=0 estado=llenos=6.00 resto=0.00
+2026-11-30T15:37:22+00:00,real,compra,KXATPCHALLENGERMATCH-26NOV30CLABER-CLA,Lorenzo Claverie,5,0.51,0.52,2.64,,46.5348,pedidos=5 estado=llenos=5.00 resto=0.00
+2026-11-30T15:51:27+00:00,real,venta,KXATPCHALLENGERMATCH-26NOV30CLABER-CLA,Lorenzo Claverie,5,0.38,0.37,1.82,,48.3523,quedan=0 estado=llenos=5.00 resto=0.00
+2026-11-30T18:49:02+00:00,real,compra,KXATPCHALLENGERMATCH-26NOV30AGUZEB-AGU,Federico Aguilar Cardozo,4,0.56,0.57,2.27,,46.083,pedidos=4 estado=llenos=4.00 resto=0.00
+2026-11-30T19:12:04+00:00,real,venta,KXATPCHALLENGERMATCH-26NOV30AGUZEB-AGU,Federico Aguilar Cardozo,4,0.69,0.68,2.7,,48.7831,quedan=0 estado=llenos=4.00 resto=0.00
