@@ -245,3 +245,6 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-12-01T19:42:07+00:00,17656348,KXATPCHALLENGERMATCH-26DEC01TURCHE-TUR,Radu David Turcanu,Andrey Chepelev,"Bogota (Los Lagartos), Colombia",2-2,0.5272,0.5321,0.52,0.45,0.44,7.7,12.7,9.9,vol<300k
 2026-12-01T20:26:16+00:00,17654961,KXWTACHALLENGERMATCH-26DEC01TUBDOD-DOD,Oceane Dodin,Alice Tubello,"Angers, France",6-1 2-2,0.8816,0.8999,0.8541,0.8,0.79,8.2,8.6,9.6,set2+precio>60+p>65
 2026-12-01T22:40:57+00:00,17656346,KXATPCHALLENGERMATCH-26DEC01ANDROD-AND,Lucas Andrade Da Silva,Johan Alexander Rodriguez Rodriguez,"Bogota (Los Lagartos), Colombia",6-4 6-7 0-0,0.6442,0.6678,0.6087,0.54,0.53,10.4,15.5,9.72,edge>10
+2026-12-02T18:37:35+00:00,17631064,KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN,Maxime Janvier,Gonzalo Villanueva,"Temuco, Chile",6-3 3-6 2-2,0.468,0.4848,0.443,0.39,0.38,7.8,15.1,9.75,reentrada
+2026-12-02T19:20:46+00:00,17631134,KXATPCHALLENGERMATCH-26DEC02HERHAI-HER,Samuel Heredia,Stefan Horia Haita,"Bogota (Los Lagartos), Colombia",6-2 4-6 0-0,0.6609,0.6598,0.6627,0.52,0.51,14.1,22.9,9.88,edge>10+p>65
+2026-12-02T21:20:28+00:00,17630538,KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI,Elena Pridankina,Lisa Pigato,"Angers, France",6-2 3-6 2-1,0.7045,0.6919,0.7234,0.62,0.61,8.4,10.6,9.92,precio>60+p>65
