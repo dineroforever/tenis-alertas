@@ -242,3 +242,6 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-12-01T14:03:53+00:00,17654339,KXATPCHALLENGERMATCH-26DEC01DEVIS-DE,Daniel De Jonge,Niels Visker,"Chisinau Indoors, Moldova",6-4 3-6 0-0,0.4761,0.5109,0.4241,0.38,0.37,9.6,20.1,9.88,vol<300k
 2026-12-01T16:40:04+00:00,17665855,KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA,Marwan Ehab,Ivan Marrero Curbelo,"Soma Bay 2, Egypt",6-1 0-6 4-4,0.4068,0.3669,0.4667,0.29,0.28,11.7,33.5,9.86,edge>10+reentrada
 2026-12-01T17:00:23+00:00,17660836,KXWTACHALLENGERMATCH-26DEC01ZOLSAM-SAM,Laura Samson,Anastasia Zolotareva,"WTA 125k Quito, Ecuador Women Singles",6-1 6-7 0-1,0.6642,0.6339,0.7096,0.6,0.59,6.4,7.7,9.6,p>65+vol<300k
+2026-12-01T19:42:07+00:00,17656348,KXATPCHALLENGERMATCH-26DEC01TURCHE-TUR,Radu David Turcanu,Andrey Chepelev,"Bogota (Los Lagartos), Colombia",2-2,0.5272,0.5321,0.52,0.45,0.44,7.7,12.7,9.9,vol<300k
+2026-12-01T20:26:16+00:00,17654961,KXWTACHALLENGERMATCH-26DEC01TUBDOD-DOD,Oceane Dodin,Alice Tubello,"Angers, France",6-1 2-2,0.8816,0.8999,0.8541,0.8,0.79,8.2,8.6,9.6,set2+precio>60+p>65
+2026-12-01T22:40:57+00:00,17656346,KXATPCHALLENGERMATCH-26DEC01ANDROD-AND,Lucas Andrade Da Silva,Johan Alexander Rodriguez Rodriguez,"Bogota (Los Lagartos), Colombia",6-4 6-7 0-0,0.6442,0.6678,0.6087,0.54,0.53,10.4,15.5,9.72,edge>10
