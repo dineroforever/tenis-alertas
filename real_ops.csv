@@ -217,3 +217,5 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-02T18:24:33+00:00,real,error,KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN,Maxime Janvier,,,,,,,"RuntimeError('Kalshi POST /portfolio/events/orders -> 403: {""error"":{""code"":""Your_location_attestation_for_API_trading_is_missing_or_expired._Please_verify_your_location_in_the_Kalshi_app_or_website,_"
 2026-12-03T15:57:13+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC03TOBTUR-TOB,Miguel Tobon,5,0.46,0.47,2.39,,46.3961,pedidos=5 estado=llenos=5.00 resto=0.00
 2026-12-03T16:06:05+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC03TOBTUR-TOB,Miguel Tobon,5,0.35,0.34,1.67,,48.0664,quedan=0 estado=llenos=5.00 resto=0.00
+2026-12-03T17:02:55+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC03ABOROD-ROD,Johan Alexander Rodriguez Rodriguez,6,0.4,0.41,2.5,,45.5656,pedidos=6 estado=llenos=6.00 resto=0.00
+2026-12-03T17:21:45+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC03ABOROD-ROD,Johan Alexander Rodriguez Rodriguez,6,,,0.0,-2.5,,no
