@@ -248,3 +248,5 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-12-02T18:37:35+00:00,17631064,KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN,Maxime Janvier,Gonzalo Villanueva,"Temuco, Chile",6-3 3-6 2-2,0.468,0.4848,0.443,0.39,0.38,7.8,15.1,9.75,reentrada
 2026-12-02T19:20:46+00:00,17631134,KXATPCHALLENGERMATCH-26DEC02HERHAI-HER,Samuel Heredia,Stefan Horia Haita,"Bogota (Los Lagartos), Colombia",6-2 4-6 0-0,0.6609,0.6598,0.6627,0.52,0.51,14.1,22.9,9.88,edge>10+p>65
 2026-12-02T21:20:28+00:00,17630538,KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI,Elena Pridankina,Lisa Pigato,"Angers, France",6-2 3-6 2-1,0.7045,0.6919,0.7234,0.62,0.61,8.4,10.6,9.92,precio>60+p>65
+2026-12-03T15:35:02+00:00,17631128,KXATPCHALLENGERMATCH-26DEC03TOBTUR-TUR,Radu David Turcanu,Miguel Tobon,"Bogota (Los Lagartos), Colombia",3-3,0.3875,0.3849,0.3913,0.32,0.31,6.7,15.5,9.92,vol<300k
+2026-12-03T16:12:51+00:00,17630711,KXWTACHALLENGERMATCH-26DEC03STRREA-STR,Valeriya Strakhova,Mell Elizabeth Reasco Gonzalez,"WTA 125k Quito, Ecuador Women Singles",5-2 3-4,0.8401,0.8479,0.8283,0.79,0.78,5.0,4.8,9.48,set2+precio>60+p>65+vol<300k
