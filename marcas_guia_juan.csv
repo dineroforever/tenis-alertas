@@ -516,3 +516,4 @@ fecha_utc,estrategia,ticker,hora_miami,volumen,vol_500k,horario_2a8pm,sets,games
 2026-12-03T17:02:54+00:00,apify_senal,KXATPCHALLENGERMATCH-26DEC03ABOROD-ROD,12:02,2170376,si,no,1-1,2-2,si,no,otro,no
 2026-12-03T18:35:09+00:00,apify_sombra,KXWTACHALLENGERMATCH-26DEC02MARPIG-PIG,13:35,728732,si,no,1-0,0-1,no,no,inicio_set2,no
 2026-12-03T18:36:05+00:00,apify_sombra,KXWTACHALLENGERMATCH-26DEC03ZAVBUR-BUR,13:36,169876,no,no,0-0,4-3,no,no,set1,no
+2026-12-04T14:10:43+00:00,apify_senal,KXATPCHALLENGERMATCH-26DEC04GEERAQ-RAQ,09:10,413975,no,no,1-1,1-0,si,no,otro,no

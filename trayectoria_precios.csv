@@ -486,3 +486,4 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo_salida,precio_salida,max_
 2026-12-03T17:21:15+00:00,real,KXATPCHALLENGERMATCH-26DEC03ABOROD-ROD,Johan Alexander Rodriguez Rodriguez,0.4,25,liquidacion,0.0,0.39,0.01,1,18,no,no,no
 2026-12-03T20:01:05+00:00,sombra,KXWTACHALLENGERMATCH-26DEC03ZAVBUR-BUR,Clara Burel,0.79,12,liquidacion,1.0,0.97,0.53,67,85,si,si,no
 2026-12-03T20:46:07+00:00,sombra,KXWTACHALLENGERMATCH-26DEC02MARPIG-PIG,Laura Pigossi,0.49,20,liquidacion,1.0,0.96,0.48,123,131,si,si,si
+2026-12-04T14:46:26+00:00,real,KXATPCHALLENGERMATCH-26DEC04GEERAQ-RAQ,Leo Raquillet,0.47,21,liquidacion,1.0,0.97,0.17,25,36,si,si,si
