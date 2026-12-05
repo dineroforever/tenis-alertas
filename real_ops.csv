@@ -226,3 +226,5 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-04T19:19:37+00:00,real,compra,KXWTACHALLENGERMATCH-26DEC04KARBUR-BUR,Clara Burel,6,0.44,0.45,2.74,,48.9449,pedidos=6 estado=llenos=6.00 resto=0.00
 2026-12-04T20:11:26+00:00,real,liquidacion,KXWTACHALLENGERMATCH-26DEC04KARBUR-BUR,Clara Burel,6,,,6.0,3.26,,yes
 2026-12-04T21:20:28+00:00,real,error,KXATPCHALLENGERMATCH-26DEC04KICSOT-SOT,Matias Soto,,,,,,,"RuntimeError('Kalshi POST /portfolio/events/orders -> 403: {""error"":{""code"":""Trading_is_not_currently_allowed_in_Washington_on_markets_in_Sports,_Elections,_Politics,_Culture,_Tech_and_Science,_and_Me"
+2026-12-05T19:25:14+00:00,real,compra,KXWTACHALLENGERMATCH-26DEC05BURKOS-KOS,Teodora Kostović,7,0.39,0.4,2.78,,52.1694,pedidos=7 estado=llenos=7.00 resto=0.00
+2026-12-05T19:29:48+00:00,real,venta,KXWTACHALLENGERMATCH-26DEC05BURKOS-KOS,Teodora Kostović,7,0.58,0.57,3.94,,56.11,quedan=0 estado=llenos=7.00 resto=0.00
