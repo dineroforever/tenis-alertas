@@ -232,3 +232,6 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-07T12:34:33+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC07BARREC-REC,Dominik Reček,0,0.83,0.82,0.0,,53.005,quedan=6 estado=llenos=0.00 resto=0.00
 2026-12-07T12:35:04+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC07BARREC-REC,Dominik Reček,6,0.83,0.64,3.87,,56.8707,quedan=0 estado=llenos=6.00 resto=0.00
 2026-12-07T18:14:18+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC07LANROS-LAN,Lewie Lane,9,0.32,0.33,3.02,,53.8536,pedidos=9 estado=llenos=9.00 resto=0.00
+2026-12-07T18:55:10+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC07LANROS-LAN,Lewie Lane,9,0.43,0.42,3.72,,57.5691,quedan=0 estado=llenos=9.00 resto=0.00
+2026-12-07T23:04:16+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC07HEROSO-HER,Samuel Heredia,5,0.59,0.6,3.03,,54.5344,pedidos=5 estado=llenos=5.00 resto=0.00
+2026-12-07T23:12:14+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC07HEROSO-HER,Samuel Heredia,5,0.51,0.5,2.46,,56.9969,quedan=0 estado=llenos=5.00 resto=0.00

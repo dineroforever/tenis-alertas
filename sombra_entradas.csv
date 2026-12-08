@@ -268,3 +268,4 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-12-06T19:19:38+00:00,17706466,KXATPCHALLENGERMATCH-26DEC06URRLOR-URR,Andres Urrea,Santiago Lora,"La Paz, Bolivia",6-4 3-6 2-3,0.4113,0.4355,0.375,0.31,0.3,10.1,26.5,9.92,edge>10
 2026-12-07T15:41:47+00:00,17705740,KXATPCHALLENGERMATCH-26DEC07NURBER-BER,Jacopo Berrettini,Zangar Nurlanuly,"Monastir 3, Tunisia",6-3 6-7 1-0,0.8082,0.825,0.783,0.7,0.69,10.8,13.0,9.8,edge>10+precio>60+p>65
 2026-12-07T16:05:02+00:00,17705740,KXATPCHALLENGERMATCH-26DEC07NURBER-BER,Jacopo Berrettini,Zangar Nurlanuly,"Monastir 3, Tunisia",6-3 6-7 2-1,0.8011,0.8132,0.783,0.67,0.66,13.1,16.8,9.38,edge>10+precio>60+p>65
+2026-12-07T22:23:28+00:00,17715006,KXATPCHALLENGERMATCH-26DEC07REMCUN-CUN,Julian Cundom,Victor Hugo Remondy Pagotto,"Rio de Janeiro, Brazil Men Singles",2-1,0.4681,0.478,0.4533,0.36,0.35,10.8,24.4,9.72,edge>10+vol<300k
