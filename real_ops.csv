@@ -237,3 +237,7 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-07T23:12:14+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC07HEROSO-HER,Samuel Heredia,5,0.51,0.5,2.46,,56.9969,quedan=0 estado=llenos=5.00 resto=0.00
 2026-12-08T00:11:59+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC07REMCUN-CUN,Julian Cundom,7,0.37,0.38,2.7,,54.2926,pedidos=7 estado=llenos=7.00 resto=0.00
 2026-12-08T00:31:46+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC07REMCUN-CUN,Julian Cundom,7,0.27,0.26,1.79,,56.086,quedan=0 estado=llenos=7.00 resto=0.00
+2026-12-08T12:52:09+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC08BALPOT-POT,Luca Potenza,7,0.39,0.4,2.92,,53.1684,pedidos=7 estado=llenos=7.00 resto=0.00
+2026-12-08T13:11:32+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC08BALPOT-POT,Luca Potenza,7,,,0.0,-2.92,,no
+2026-12-08T13:40:58+00:00,real,omitida,KXATPCHALLENGERMATCH-26DEC08ZANJAN-JAN,Maxime Janvier,,0.56,,,,,bot detenido (meta de 25 operaciones completada)
+2026-12-08T16:43:17+00:00,real,omitida,KXATPCHALLENGERMATCH-26DEC08FARGAN-GAN,Adhithya Ganesan,,0.43,,,,,bot detenido (meta de 25 operaciones completada)

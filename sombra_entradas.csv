@@ -270,3 +270,4 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-12-07T16:05:02+00:00,17705740,KXATPCHALLENGERMATCH-26DEC07NURBER-BER,Jacopo Berrettini,Zangar Nurlanuly,"Monastir 3, Tunisia",6-3 6-7 2-1,0.8011,0.8132,0.783,0.67,0.66,13.1,16.8,9.38,edge>10+precio>60+p>65
 2026-12-07T22:23:28+00:00,17715006,KXATPCHALLENGERMATCH-26DEC07REMCUN-CUN,Julian Cundom,Victor Hugo Remondy Pagotto,"Rio de Janeiro, Brazil Men Singles",2-1,0.4681,0.478,0.4533,0.36,0.35,10.8,24.4,9.72,edge>10+vol<300k
 2026-12-08T00:32:54+00:00,17715006,KXATPCHALLENGERMATCH-26DEC07REMCUN-REM,Victor Hugo Remondy Pagotto,Julian Cundom,"Rio de Janeiro, Brazil Men Singles",7-5 4-6 2-1,0.7833,0.8055,0.75,0.68,0.67,10.3,12.6,9.52,edge>10+reentrada+precio>60+p>65
+2026-12-08T13:28:55+00:00,17706589,KXATPCHALLENGERMATCH-26DEC08ZANJAN-JAN,Maxime Janvier,Nicolas Zanellato,"Rio de Janeiro, Brazil Men Singles",3-2,0.6633,0.6746,0.6462,0.59,0.58,7.3,9.2,9.44,p>65
