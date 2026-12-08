@@ -241,3 +241,4 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-08T13:11:32+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC08BALPOT-POT,Luca Potenza,7,,,0.0,-2.92,,no
 2026-12-08T13:40:58+00:00,real,omitida,KXATPCHALLENGERMATCH-26DEC08ZANJAN-JAN,Maxime Janvier,,0.56,,,,,bot detenido (meta de 25 operaciones completada)
 2026-12-08T16:43:17+00:00,real,omitida,KXATPCHALLENGERMATCH-26DEC08FARGAN-GAN,Adhithya Ganesan,,0.43,,,,,bot detenido (meta de 25 operaciones completada)
+2026-12-08T19:46:10+00:00,real,omitida,KXATPCHALLENGERMATCH-26DEC08ABODEV-DEV,Murkel Dellien,,0.32,,,,,bot detenido (meta de 25 operaciones completada)
