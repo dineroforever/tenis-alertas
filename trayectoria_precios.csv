@@ -511,3 +511,5 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo_salida,precio_salida,max_
 2026-12-07T18:55:09+00:00,real,KXATPCHALLENGERMATCH-26DEC07LANROS-LAN,Lewie Lane,0.32,31,valor_justo,0.43,0.56,0.18,29,41,si,si,si
 2026-12-07T23:09:31+00:00,sombra,KXATPCHALLENGERMATCH-26DEC07REMCUN-CUN,Julian Cundom,0.36,27,valor_justo,0.21,0.62,0.17,24,46,si,si,si
 2026-12-07T23:12:13+00:00,real,KXATPCHALLENGERMATCH-26DEC07HEROSO-HER,Samuel Heredia,0.59,16,valor_justo,0.51,0.71,0.51,6,8,si,si,no
+2026-12-08T00:31:44+00:00,real,KXATPCHALLENGERMATCH-26DEC07REMCUN-CUN,Julian Cundom,0.37,27,valor_justo,0.27,0.42,0.16,6,20,si,no,no
+2026-12-08T01:11:03+00:00,sombra,KXATPCHALLENGERMATCH-26DEC07REMCUN-REM,Victor Hugo Remondy Pagotto,0.68,14,liquidacion,0.0,0.81,0.03,14,38,si,no,no

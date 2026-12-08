@@ -235,3 +235,5 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-07T18:55:10+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC07LANROS-LAN,Lewie Lane,9,0.43,0.42,3.72,,57.5691,quedan=0 estado=llenos=9.00 resto=0.00
 2026-12-07T23:04:16+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC07HEROSO-HER,Samuel Heredia,5,0.59,0.6,3.03,,54.5344,pedidos=5 estado=llenos=5.00 resto=0.00
 2026-12-07T23:12:14+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC07HEROSO-HER,Samuel Heredia,5,0.51,0.5,2.46,,56.9969,quedan=0 estado=llenos=5.00 resto=0.00
+2026-12-08T00:11:59+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC07REMCUN-CUN,Julian Cundom,7,0.37,0.38,2.7,,54.2926,pedidos=7 estado=llenos=7.00 resto=0.00
+2026-12-08T00:31:46+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC07REMCUN-CUN,Julian Cundom,7,0.27,0.26,1.79,,56.086,quedan=0 estado=llenos=7.00 resto=0.00
