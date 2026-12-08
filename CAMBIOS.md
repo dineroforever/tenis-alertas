@@ -5,6 +5,10 @@ Cambios técnicos (fallos, registros, fiabilidad): se hacen y se avisa a Roberto
 Cambios de estrategia u operación (filtros, edge, reglas de bloqueo, tamaño, frenos, horarios, modo real/paper): solo con el "sí" explícito de Roberto.
 Cada cambio se anota aquí: fecha · qué · por qué · quién aprobó.
 
+## Diciembre 2026
+
+- **8-dic** · Real: arranca la prueba 4 de 25 ops con las mismas reglas (5% del saldo, tope diario $7,50, freno $15 desde el máximo o 5 pérdidas seguidas, edge mínimo 5 pp, pausa 9 pm–7 am) (`alertas.yml`) · la prueba 3 terminó con 25 ops (24 en el registro al 8-dic: 12 ganadas, −$2,32); acumulado real ≈70 ops, ≈+$6,80; reglas siguen congeladas hasta 100 ops reales · el 1–2 dic se perdieron 13 compras por la verificación de ubicación de Kalshi vencida · aprobado por Roberto.
+
 ## Noviembre 2026
 
 - **27-nov** · Edge mínimo para operar vuelve a 5 pp (antes 7 pp); se mantiene la pausa de 9 pm a 7 am. Son las reglas de la versión con mejor resultado en real (V1/V2: 30 ops, +$19,02) (`tenis_alertas.py`) · en real, la franja 5–7 pp ganó (21 ops, +$12,19) y la de 7–10 pp perdió (27 ops, −$8,12); la caída del 15–18 nov coincidió con una mala racha también en paper, no con un cambio de código · **reglas de estrategia congeladas hasta 100 operaciones reales**: solo cambios técnicos hasta entonces · aprobado por Roberto.
