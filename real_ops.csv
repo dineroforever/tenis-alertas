@@ -242,3 +242,6 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-08T13:40:58+00:00,real,omitida,KXATPCHALLENGERMATCH-26DEC08ZANJAN-JAN,Maxime Janvier,,0.56,,,,,bot detenido (meta de 25 operaciones completada)
 2026-12-08T16:43:17+00:00,real,omitida,KXATPCHALLENGERMATCH-26DEC08FARGAN-GAN,Adhithya Ganesan,,0.43,,,,,bot detenido (meta de 25 operaciones completada)
 2026-12-08T19:46:10+00:00,real,omitida,KXATPCHALLENGERMATCH-26DEC08ABODEV-DEV,Murkel Dellien,,0.32,,,,,bot detenido (meta de 25 operaciones completada)
+2026-12-08T23:06:58+00:00,real,reinicio,,,,,,,,,inicia prueba 4 de 25 operaciones
+2026-12-08T23:30:36+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC08GOMCIG-CIG,Thiago Cigarran,10,0.26,0.27,2.73,,50.4337,pedidos=10 estado=llenos=10.00 resto=0.00
+2026-12-08T23:37:46+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC08GOMCIG-CIG,Thiago Cigarran,10,0.43,0.42,4.13,,54.5621,quedan=0 estado=llenos=10.00 resto=0.00
