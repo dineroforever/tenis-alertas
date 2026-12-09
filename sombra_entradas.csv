@@ -277,3 +277,4 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-12-08T19:42:47+00:00,17706505,KXATPCHALLENGERMATCH-26DEC08ABODEV-DEV,Murkel Dellien,Valerio Aboian,"La Paz, Bolivia",6-4 3-6 1-0,0.5093,0.5378,0.4667,0.39,0.38,11.9,25.2,9.75,edge>10
 2026-12-08T19:56:41+00:00,17706587,KXATPCHALLENGERMATCH-26DEC08ORLRIB-RIB,Franco Ribero,Vladyslav Orlov,"Rio de Janeiro, Brazil Men Singles",6-4 4-4,0.7066,0.7046,0.7096,0.59,0.58,11.7,16.3,9.44,edge>10+set2+p>65
 2026-12-09T00:04:00+00:00,17706584,KXATPCHALLENGERMATCH-26DEC08GOMCIG-CIG,Thiago Cigarran,Federico Agustin Gomez,"Rio de Janeiro, Brazil Men Singles",6-4 1-1,0.5755,0.6125,0.52,0.48,0.46,9.5,15.7,9.6,reentrada+set2
+2026-12-09T14:28:52+00:00,17676224,KXATPCHALLENGERMATCH-26DEC09AGUROD-ROD,Santiago Rodriguez Taverna,Federico Aguilar Cardozo,"Rio de Janeiro, Brazil Men Singles",6-4 2-3,0.8678,0.8769,0.8541,0.76,0.75,10.8,12.3,9.88,edge>10+set2+precio>60+p>65+vol<300k
