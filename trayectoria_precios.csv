@@ -527,3 +527,4 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo_salida,precio_salida,max_
 2026-12-09T01:12:46+00:00,sombra,KXATPCHALLENGERMATCH-26DEC08GOMCIG-CIG,Thiago Cigarran,0.48,20,valor_justo,0.09,0.49,0.01,3,69,no,no,no
 2026-12-09T12:18:42+00:00,real,KXATPCHALLENGERMATCH-26DEC09WISURS-WIS,Max Wiskandt,0.47,21,valor_justo,0.61,0.61,0.37,11,11,si,si,no
 2026-12-09T15:40:56+00:00,sombra,KXATPCHALLENGERMATCH-26DEC09AGUROD-ROD,Santiago Rodriguez Taverna,0.76,13,valor_justo,0.91,0.94,0.59,64,72,si,si,no
+2026-12-09T17:01:08+00:00,real,KXATPCHALLENGERMATCH-26DEC09BRUKRA-KRA,Michal Krajci,0.25,40,liquidacion,0.0,0.39,0.01,5,27,si,si,si
