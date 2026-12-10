@@ -278,3 +278,5 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-12-08T19:56:41+00:00,17706587,KXATPCHALLENGERMATCH-26DEC08ORLRIB-RIB,Franco Ribero,Vladyslav Orlov,"Rio de Janeiro, Brazil Men Singles",6-4 4-4,0.7066,0.7046,0.7096,0.59,0.58,11.7,16.3,9.44,edge>10+set2+p>65
 2026-12-09T00:04:00+00:00,17706584,KXATPCHALLENGERMATCH-26DEC08GOMCIG-CIG,Thiago Cigarran,Federico Agustin Gomez,"Rio de Janeiro, Brazil Men Singles",6-4 1-1,0.5755,0.6125,0.52,0.48,0.46,9.5,15.7,9.6,reentrada+set2
 2026-12-09T14:28:52+00:00,17676224,KXATPCHALLENGERMATCH-26DEC09AGUROD-ROD,Santiago Rodriguez Taverna,Federico Aguilar Cardozo,"Rio de Janeiro, Brazil Men Singles",6-4 2-3,0.8678,0.8769,0.8541,0.76,0.75,10.8,12.3,9.88,edge>10+set2+precio>60+p>65+vol<300k
+2026-12-10T12:57:07+00:00,17676045,KXATPCHALLENGERMATCH-26DEC10MONHOL-HOL,August Holmgren,Johannus Monday,"Copenhagen, Denmark",3-3,0.6407,0.6621,0.6087,0.57,0.56,7.1,9.0,9.69,vol<300k
+2026-12-10T13:52:28+00:00,17676321,KXATPCHALLENGERMATCH-26DEC10POKREC-REC,Dominik Reček,Lukas Pokorny,"Trnava 2, Slovakia",6-3 4-6 0-0,0.5096,0.5471,0.4533,0.38,0.37,13.0,28.5,9.88,edge>10
