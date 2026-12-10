@@ -451,3 +451,4 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo,precio_salida,candado_10_
 2026-12-09T17:01:08+00:00,real,KXATPCHALLENGERMATCH-26DEC09BRUKRA-KRA,Michal Krajci,0.25,40,liquidacion,0.0,0.26,0.25,0.26,0.27
 2026-12-10T13:06:04+00:00,sombra,KXATPCHALLENGERMATCH-26DEC10MONHOL-HOL,August Holmgren,0.57,17,valor_justo,0.53,,,,
 2026-12-10T14:26:27+00:00,sombra,KXATPCHALLENGERMATCH-26DEC10POKREC-REC,Dominik Reček,0.38,26,liquidacion,0.0,0.39,0.38,0.39,0.41
+2026-12-10T20:01:00+00:00,real,KXATPCHALLENGERMATCH-26DEC10GOMDE-GOM,Juan Sebastian Gomez,0.45,22,liquidacion,0.0,0.47,0.41,0.47,0.47

@@ -249,3 +249,5 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-09T12:18:43+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC09WISURS-WIS,Max Wiskandt,6,0.61,0.6,3.56,,55.1974,quedan=0 estado=llenos=6.00 resto=0.00
 2026-12-09T16:33:57+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC09BRUKRA-KRA,Michal Krajci,11,0.25,0.26,2.89,,52.303,pedidos=11 estado=llenos=11.00 resto=0.00
 2026-12-09T17:01:06+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC09BRUKRA-KRA,Michal Krajci,11,,,0.0,-2.89,,no
+2026-12-10T19:25:46+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC10GOMDE-GOM,Juan Sebastian Gomez,6,0.45,0.46,2.8,,49.499,pedidos=6 estado=llenos=6.00 resto=0.00
+2026-12-10T20:00:58+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC10GOMDE-GOM,Juan Sebastian Gomez,6,,,0.0,-2.8,,no
