@@ -281,3 +281,4 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-12-10T12:57:07+00:00,17676045,KXATPCHALLENGERMATCH-26DEC10MONHOL-HOL,August Holmgren,Johannus Monday,"Copenhagen, Denmark",3-3,0.6407,0.6621,0.6087,0.57,0.56,7.1,9.0,9.69,vol<300k
 2026-12-10T13:52:28+00:00,17676321,KXATPCHALLENGERMATCH-26DEC10POKREC-REC,Dominik Reček,Lukas Pokorny,"Trnava 2, Slovakia",6-3 4-6 0-0,0.5096,0.5471,0.4533,0.38,0.37,13.0,28.5,9.88,edge>10
 2026-12-11T21:14:12+00:00,17676219,KXATPCHALLENGERMATCH-26DEC11STOROD-STO,Leonardo Storck Franca,Lorenzo Joaquin Rodriguez,"Rio de Janeiro, Brazil Men Singles",7-6 2-3,0.6048,0.6367,0.557,0.44,0.43,16.5,32.3,9.68,edge>10+set2
+2026-12-12T14:02:05+00:00,17676055,KXATPCHALLENGERMATCH-26DEC12RINMON-MON,Johannus Monday,Daniel Rincon,"Copenhagen, Denmark",6-7 6-2 5-6,0.501,0.4884,0.52,0.43,0.42,7.1,12.0,9.89,reentrada
