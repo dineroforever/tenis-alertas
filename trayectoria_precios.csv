@@ -535,3 +535,4 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo_salida,precio_salida,max_
 2026-12-11T16:44:48+00:00,real,KXATPCHALLENGERMATCH-26DEC11GOMBAR-GOM,Federico Agustin Gomez,0.45,22,valor_justo,0.2,0.45,0.11,1,6,no,no,no
 2026-12-11T17:04:21+00:00,real,KXATPCHALLENGERMATCH-26DEC11GADDE-DE,Daniel De Jonge,0.38,26,valor_justo,0.3,0.37,0.3,1,4,no,no,no
 2026-12-11T20:45:58+00:00,real,KXATPCHALLENGERMATCH-26DEC11FICAND-FIC,Juan Pablo Ficovich,0.4,25,liquidacion,0.0,0.45,0.22,3,12,si,no,no
+2026-12-11T22:00:38+00:00,sombra,KXATPCHALLENGERMATCH-26DEC11STOROD-STO,Leonardo Storck Franca,0.44,22,liquidacion,1.0,0.97,0.39,42,46,si,si,si
