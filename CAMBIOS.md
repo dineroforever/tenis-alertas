@@ -7,6 +7,7 @@ Cada cambio se anota aquí: fecha · qué · por qué · quién aprobó.
 
 ## Diciembre 2026
 
+- **12-dic** · Real: deja de vender por valor justo y aguanta cada posición hasta que Kalshi liquide; la venta por valor justo se anota como "venta_sombra" en `real_ops.csv` y se avisa por Telegram (🟡) para comparar. Variable `REAL_SALIDA` (liquidacion / valor_justo) (`kalshi_real.py`) · con los resultados finales de Kalshi: en las 79 ops reales el jugador comprado ganó 39 (49%) a un precio medio de 41¢; resultado real −$2,83 vs +$28,40 aguantando (las ventas recortaron $75 en ganadoras y ahorraron $44 en perdedoras); en 5.600 momentos el precio de Kalshi predice mejor que el modelo (Brier 0,234 vs 0,240), así que vender cuando el modelo dice que ya no vale no tiene base; el paper sobrestimaba las ventas (auditoría oct) · se evalúa a las 25 ops comparando real aguantando vs sombra · excepción a la congelación del 27-nov, aprobada por Roberto.
 - **8-dic** · Real: arranca la prueba 4 de 25 ops con las mismas reglas (5% del saldo, tope diario $7,50, freno $15 desde el máximo o 5 pérdidas seguidas, edge mínimo 5 pp, pausa 9 pm–7 am) (`alertas.yml`) · la prueba 3 terminó con 25 ops (24 en el registro al 8-dic: 12 ganadas, −$2,32); acumulado real ≈70 ops, ≈+$6,80; reglas siguen congeladas hasta 100 ops reales · el 1–2 dic se perdieron 13 compras por la verificación de ubicación de Kalshi vencida · aprobado por Roberto.
 
 ## Noviembre 2026
