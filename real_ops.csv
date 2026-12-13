@@ -261,3 +261,6 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-11T20:45:56+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC11FICAND-FIC,Juan Pablo Ficovich,6,,,0.0,-2.5,,no
 2026-12-12T13:13:59+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC12RINMON-MON,Johannus Monday,4,0.55,0.56,2.27,,43.5733,pedidos=4 estado=llenos=4.00 resto=0.00
 2026-12-12T13:49:22+00:00,real,venta,KXATPCHALLENGERMATCH-26DEC12RINMON-MON,Johannus Monday,4,0.73,0.72,2.86,,46.4381,quedan=0 estado=llenos=4.00 resto=0.00
+2026-12-13T12:38:36+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC13IAKSAR-SAR,Daniil Sarksian,6,0.36,0.37,2.26,,44.1813,pedidos=6 estado=llenos=6.00 resto=0.00
+2026-12-13T12:41:49+00:00,real,venta_sombra,KXATPCHALLENGERMATCH-26DEC13IAKSAR-SAR,Daniil Sarksian,6,0.3,,1.8,,,no se vende: se aguanta hasta la liquidación
+2026-12-13T13:01:25+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC13IAKSAR-SAR,Daniil Sarksian,6,,,6.0,3.74,,yes

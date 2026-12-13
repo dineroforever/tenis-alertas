@@ -540,3 +540,5 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo_salida,precio_salida,max_
 2026-12-12T14:17:43+00:00,sombra,KXATPCHALLENGERMATCH-26DEC12RINMON-MON,Johannus Monday,0.43,23,valor_justo,0.99,0.99,0.31,16,16,si,si,si
 2026-12-12T17:01:45+00:00,sombra,KXATPCHALLENGERMATCH-26DEC12ALVALVA-ALV,Mateus Alves,0.29,34,valor_justo,0.27,0.35,0.17,19,26,si,si,no
 2026-12-12T21:53:35+00:00,sombra,KXATPCHALLENGERMATCH-26DEC12ANDAMB-AND,Lucas Andrade Da Silva,0.57,17,valor_justo,0.87,0.87,0.51,61,61,si,si,si
+2026-12-13T12:41:49+00:00,real,KXATPCHALLENGERMATCH-26DEC13IAKSAR-SAR,Daniil Sarksian,0.36,27,valor_justo,0.3,0.42,0.3,1,3,si,no,no
+2026-12-13T12:46:28+00:00,sombra,KXWTACHALLENGERMATCH-26DEC13HODBOU-BOU,Liv Boulard,0.54,18,liquidacion,1.0,0.96,0.49,27,35,si,si,si
