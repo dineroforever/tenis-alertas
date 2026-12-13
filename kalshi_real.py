@@ -38,6 +38,7 @@ VOL_MIN = float(os.getenv("REAL_VOL_MIN", "300000"))  # real solo en partidos co
 META_OPS = int(os.getenv("REAL_META_OPS", "25"))
 PRUEBA = os.getenv("REAL_PRUEBA", "1")  # número de prueba; cambiarlo reinicia el contador si la anterior llegó a la meta
 DESLIZ = 0.01  # se acepta pagar hasta 1¢ más que el ask del paper (o vender 1¢ bajo el bid)
+SALIDA = os.getenv("REAL_SALIDA", "liquidacion")  # liquidacion: aguanta hasta que Kalshi liquide; valor_justo: vende con el paper (decisión de Roberto 12-dic)
 BASE = "https://api.elections.kalshi.com/trade-api/v2"
 LOG = os.getenv("LOG_REAL", "real_ops.csv")
 MIAMI = ZoneInfo("America/New_York")
@@ -327,7 +328,16 @@ def salida(est, mid, bid, aviso):
                 aviso(f"🧪 ENSAYO (no se envió): vendería {p['contratos']} de {p['jugador']} a {bid * 100:.0f}¢ "
                       f"(≈{'+' if g >= 0 else '−'}${abs(g):.2f} antes de comisión)")
             return
-        if mid in r["pos"]:
+        if mid in r["pos"] and SALIDA == "liquidacion":
+            # 12-dic: el real aguanta hasta la liquidación; la venta por valor justo solo se anota en sombra
+            p = r["pos"][mid]
+            if not p.get("sombra_venta"):
+                p["sombra_venta"] = bid
+                _log("venta_sombra", p.get("ticker", ""), p.get("jugador", ""), p.get("contratos", ""), bid, "",
+                     round(bid * float(p.get("contratos") or 0), 2), "", "", "no se vende: se aguanta hasta la liquidación")
+                aviso(f"🟡 Real: se mantiene {p.get('jugador', '')} hasta el final del partido "
+                      f"(la salida vieja habría vendido a {bid * 100:.0f}¢)")
+        elif mid in r["pos"]:
             r["pos"][mid]["vender"] = True
             r["pos"][mid]["bid_paper"] = bid
         mantener(est, aviso)
