@@ -264,3 +264,9 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-13T12:38:36+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC13IAKSAR-SAR,Daniil Sarksian,6,0.36,0.37,2.26,,44.1813,pedidos=6 estado=llenos=6.00 resto=0.00
 2026-12-13T12:41:49+00:00,real,venta_sombra,KXATPCHALLENGERMATCH-26DEC13IAKSAR-SAR,Daniil Sarksian,6,0.3,,1.8,,,no se vende: se aguanta hasta la liquidación
 2026-12-13T13:01:25+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC13IAKSAR-SAR,Daniil Sarksian,6,,,6.0,3.74,,yes
+2026-12-13T16:04:05+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC13CAZMON-MON,Johannus Monday,9,0.28,0.29,2.65,,47.5342,pedidos=9 estado=llenos=9.00 resto=0.00
+2026-12-13T16:09:04+00:00,real,venta_sombra,KXATPCHALLENGERMATCH-26DEC13CAZMON-MON,Johannus Monday,9,0.34,,3.06,,,no se vende: se aguanta hasta la liquidación
+2026-12-13T16:46:27+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC13CAZMON-MON,Johannus Monday,9,,,0.0,-2.65,,no
+2026-12-13T17:10:03+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC13COSNOA-COS,Vitor Costa Goncalves,4,0.55,0.56,2.27,,45.2649,pedidos=4 estado=llenos=4.00 resto=0.00
+2026-12-13T17:19:55+00:00,real,venta_sombra,KXATPCHALLENGERMATCH-26DEC13COSNOA-COS,Vitor Costa Goncalves,4,0.97,,3.88,,,no se vende: se aguanta hasta la liquidación
+2026-12-13T17:26:13+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC13COSNOA-COS,Vitor Costa Goncalves,4,,,4.0,1.73,,yes
