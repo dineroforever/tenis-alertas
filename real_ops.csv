@@ -270,3 +270,7 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-13T17:10:03+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC13COSNOA-COS,Vitor Costa Goncalves,4,0.55,0.56,2.27,,45.2649,pedidos=4 estado=llenos=4.00 resto=0.00
 2026-12-13T17:19:55+00:00,real,venta_sombra,KXATPCHALLENGERMATCH-26DEC13COSNOA-COS,Vitor Costa Goncalves,4,0.97,,3.88,,,no se vende: se aguanta hasta la liquidación
 2026-12-13T17:26:13+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC13COSNOA-COS,Vitor Costa Goncalves,4,,,4.0,1.73,,yes
+2026-12-14T16:19:47+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC14BOBHUR-HUR,Millen Hurrion,8,0.28,0.29,2.35,,46.912,pedidos=8 estado=llenos=8.00 resto=0.00
+2026-12-14T16:50:49+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC14BOBHUR-HUR,Millen Hurrion,8,,,0.0,-2.35,,no
+2026-12-14T17:53:59+00:00,real,compra,KXWTACHALLENGERMATCH-26DEC14PIGLAB-LAB,Aneta Laboutkova,5,0.49,0.5,2.54,,44.3745,pedidos=5 estado=llenos=5.00 resto=0.00
+2026-12-14T18:26:35+00:00,real,liquidacion,KXWTACHALLENGERMATCH-26DEC14PIGLAB-LAB,Aneta Laboutkova,5,,,0.0,-2.54,,no
