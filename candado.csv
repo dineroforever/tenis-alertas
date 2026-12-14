@@ -467,3 +467,4 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo,precio_salida,candado_10_
 2026-12-13T16:09:04+00:00,real,KXATPCHALLENGERMATCH-26DEC13CAZMON-MON,Johannus Monday,0.28,34,valor_justo,0.34,,,,
 2026-12-13T16:09:05+00:00,sombra,KXATPCHALLENGERMATCH-26DEC13CAZMON-MON,Johannus Monday,0.55,18,valor_justo,0.34,0.57,0.47,0.57,0.57
 2026-12-13T17:19:55+00:00,real,KXATPCHALLENGERMATCH-26DEC13COSNOA-COS,Vitor Costa Goncalves,0.55,18,valor_justo,0.97,,,,
+2026-12-13T20:34:45+00:00,sombra,KXATPCHALLENGERMATCH-26DEC13LORLIB-LOR,Santiago Lora,0.39,25,valor_justo,0.99,0.4,0.34,0.4,0.42
