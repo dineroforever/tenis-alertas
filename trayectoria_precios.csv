@@ -553,3 +553,6 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo_salida,precio_salida,max_
 2026-12-14T16:50:51+00:00,sombra,KXATPCHALLENGERMATCH-26DEC14BOBHUR-HUR,Millen Hurrion,0.37,27,liquidacion,0.0,0.9,0.18,28,117,si,si,si
 2026-12-14T17:11:56+00:00,sombra,KXWTACHALLENGERMATCH-26DEC14PIGLAB-PIG,Lisa Pigato,0.43,23,valor_justo,0.36,0.38,0.32,3,18,no,no,no
 2026-12-14T18:26:36+00:00,real,KXWTACHALLENGERMATCH-26DEC14PIGLAB-LAB,Aneta Laboutkova,0.49,20,liquidacion,0.0,0.5,0.15,5,33,no,no,no
+2026-12-14T19:41:17+00:00,real,KXATPCHALLENGERMATCH-26DEC14BINMOU-MOU,Manuel Mouilleron Salvo,0.36,27,liquidacion,1.0,0.95,0.22,50,66,si,si,si
+2026-12-14T20:10:20+00:00,sombra,KXATPCHALLENGERMATCH-26DEC14COOLOR-COO,Stefan Cooper,0.39,25,valor_justo,0.21,0.4,0.08,30,58,no,no,no
+2026-12-14T22:23:37+00:00,sombra,KXATPCHALLENGERMATCH-26DEC14CAMMAL-MAL,Bruno Malacarne,0.28,35,valor_justo,0.96,0.95,0.21,48,48,si,si,si

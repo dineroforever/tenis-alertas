@@ -274,3 +274,5 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-14T16:50:49+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC14BOBHUR-HUR,Millen Hurrion,8,,,0.0,-2.35,,no
 2026-12-14T17:53:59+00:00,real,compra,KXWTACHALLENGERMATCH-26DEC14PIGLAB-LAB,Aneta Laboutkova,5,0.49,0.5,2.54,,44.3745,pedidos=5 estado=llenos=5.00 resto=0.00
 2026-12-14T18:26:35+00:00,real,liquidacion,KXWTACHALLENGERMATCH-26DEC14PIGLAB-LAB,Aneta Laboutkova,5,,,0.0,-2.54,,no
+2026-12-14T18:35:37+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC14BINMOU-MOU,Manuel Mouilleron Salvo,6,0.36,0.37,2.26,,42.1177,pedidos=6 estado=llenos=6.00 resto=0.00
+2026-12-14T19:41:15+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC14BINMOU-MOU,Manuel Mouilleron Salvo,6,,,6.0,3.74,,yes
