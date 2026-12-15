@@ -556,3 +556,6 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo_salida,precio_salida,max_
 2026-12-14T19:41:17+00:00,real,KXATPCHALLENGERMATCH-26DEC14BINMOU-MOU,Manuel Mouilleron Salvo,0.36,27,liquidacion,1.0,0.95,0.22,50,66,si,si,si
 2026-12-14T20:10:20+00:00,sombra,KXATPCHALLENGERMATCH-26DEC14COOLOR-COO,Stefan Cooper,0.39,25,valor_justo,0.21,0.4,0.08,30,58,no,no,no
 2026-12-14T22:23:37+00:00,sombra,KXATPCHALLENGERMATCH-26DEC14CAMMAL-MAL,Bruno Malacarne,0.28,35,valor_justo,0.96,0.95,0.21,48,48,si,si,si
+2026-12-15T13:31:21+00:00,real,KXATPCHALLENGERMATCH-26DEC15MAKPER-PER,Giulio Perego,0.58,17,liquidacion,0.0,0.85,0.33,35,51,si,si,si
+2026-12-15T13:47:40+00:00,sombra,KXATPCHALLENGERMATCH-26DEC15CUISAM-SAM,Kasidit Samrej,0.28,35,valor_justo,0.21,0.6,0.18,37,58,si,si,si
+2026-12-15T15:55:29+00:00,sombra,KXATPCHALLENGERMATCH-26DEC14AGUROD-ROD,Lorenzo Joaquin Rodriguez,0.37,27,valor_justo,0.98,0.98,0.35,36,36,si,si,si
