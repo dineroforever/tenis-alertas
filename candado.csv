@@ -482,3 +482,5 @@ fecha_utc,tipo,ticker,jugador,entrada,contratos,motivo,precio_salida,candado_10_
 2026-12-15T15:55:29+00:00,sombra,KXATPCHALLENGERMATCH-26DEC14AGUROD-ROD,Lorenzo Joaquin Rodriguez,0.37,27,valor_justo,0.98,,,,
 2026-12-16T14:43:46+00:00,sombra,KXATPCHALLENGERMATCH-26DEC16WILGAD-WIL,Benjamin Willwerth,0.53,18,valor_justo,0.5,,,,
 2026-12-16T15:14:45+00:00,sombra,KXWTACHALLENGERMATCH-26DEC16SORJAC-JAC,Elsa Jacquemot,0.67,14,valor_justo,0.31,,,,
+2026-12-16T18:32:37+00:00,sombra,KXATPCHALLENGERMATCH-26DEC15MARRIB-RIB,Franco Ribero,0.49,20,valor_justo,0.98,,,,
+2026-12-16T21:04:59+00:00,sombra,KXWTACHALLENGERMATCH-26DEC16MINTIM-MIN,Greet Minnen,0.65,15,valor_justo,0.78,,,,
