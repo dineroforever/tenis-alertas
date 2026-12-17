@@ -278,3 +278,4 @@ fecha_utc,modo,evento,ticker,jugador,contratos,precio_paper,precio_limite,dinero
 2026-12-14T19:41:15+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC14BINMOU-MOU,Manuel Mouilleron Salvo,6,,,6.0,3.74,,yes
 2026-12-15T12:40:46+00:00,real,compra,KXATPCHALLENGERMATCH-26DEC15MAKPER-PER,Giulio Perego,4,0.58,0.59,2.43,,45.6901,pedidos=4 estado=llenos=4.00 resto=0.00
 2026-12-15T13:31:52+00:00,real,liquidacion,KXATPCHALLENGERMATCH-26DEC15MAKPER-PER,Giulio Perego,4,,,0.0,-2.43,,no
+2026-12-17T15:57:59+00:00,real,error,KXATPCHALLENGERMATCH-26DEC17VILDLF-DLF,Santiago De la Fuente,,,,,,,"RuntimeError('Kalshi POST /portfolio/events/orders -> 403: {""error"":{""code"":""Your_location_attestation_for_API_trading_is_missing_or_expired._Please_verify_your_location_in_the_Kalshi_app_or_website,_"
