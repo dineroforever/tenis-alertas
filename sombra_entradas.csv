@@ -303,3 +303,4 @@ fecha_utc,match_id,ticker,jugador,rival,torneo,marcador,p_final,p_score,p_casa,a
 2026-12-17T15:09:55+00:00,17727780,KXATPCHALLENGERMATCH-26DEC17VILDLF-DLF,Santiago De la Fuente,Gonzalo Villanueva,"Blumenau, Brazil Men Singles",6-4 0-1,0.5093,0.5466,0.4533,0.4,0.39,10.9,22.1,10.0,edge>10+set2+vol<300k
 2026-12-17T18:56:42+00:00,17727790,KXATPCHALLENGERMATCH-26DEC17ORLKIC-ORL,Vladyslav Orlov,Nicolas Kicker,"Blumenau, Brazil Men Singles",6-2 5-6,0.6248,0.6573,0.5759,0.53,0.52,9.5,14.1,9.54,set2
 2026-12-19T18:25:01+00:00,17727791,KXATPCHALLENGERMATCH-26DEC19ROCGUI-GUI,Alvaro Guillen Meza,Oriol Roca Batalla,"Blumenau, Brazil Men Singles",5-5,0.4082,0.3977,0.4241,0.32,0.31,8.8,21.7,9.92,vol<300k
+2026-12-19T20:04:26+00:00,17727791,KXATPCHALLENGERMATCH-26DEC19ROCGUI-ROC,Oriol Roca Batalla,Alvaro Guillen Meza,"Blumenau, Brazil Men Singles",6-7 6-1 2-1,0.8453,0.8567,0.8283,0.79,0.78,5.5,5.4,9.48,reentrada+precio>60+p>65
