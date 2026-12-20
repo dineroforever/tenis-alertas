@@ -1,0 +1,48 @@
+name: Clima mediodia (papel)
+
+# Prueba en papel de 4 semanas (aprobada por Roberto 19-dic): anota los contratos
+# de temperatura máxima de 90-97¢ a las 12 pm locales y luego su resultado.
+# No compra nada, no usa Apify ni llaves de Kalshi.
+on:
+  schedule:
+    - cron: "5,35 16-21 * * *"  # cubre el mediodía de ET, CT, MT y PT, en invierno y en verano
+  workflow_dispatch: {}
+
+concurrency:
+  group: clima-mediodia
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  papel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Anotar y liquidar
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python clima_mediodia.py
+      - name: Guardar registro
+        if: always()
+        run: |
+          git config user.name "bot-clima"
+          git config user.email "bot-clima@users.noreply.github.com"
+          if [ ! -f clima_mediodia.csv ]; then exit 0; fi
+          cp clima_mediodia.csv /tmp/cm.csv
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/cm.csv clima_mediodia.csv
+            git add clima_mediodia.csv
+            if git diff --cached --quiet; then break; fi
+            if git commit -q -m "Registro clima mediodia" && git push -q; then break; fi
+            sleep 5
+          done
